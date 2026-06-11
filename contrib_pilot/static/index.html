@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ContribPilot · Open Source Contribution Coach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <div class="brand">
+        <span class="brand__logo">◆</span>
+        <div class="brand__text">
+          <h1>ContribPilot</h1>
+          <p>Your AI open-source contribution coach</p>
+        </div>
+      </div>
+      <div class="header__actions">
+        <a id="gitlab-login" class="gitlab-btn" href="#" target="_blank" rel="noopener noreferrer" title="Connect your GitLab account">
+          <svg class="gitlab-btn__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="m22.65 9.39-1.78-5.45a.86.86 0 0 0-.81-.59h-6.64l1.03 3.18h4.58l-3.54 2.57 1.35 4.15-3.54-2.57-2.16 1.57 1.35-4.15-3.54-2.57h4.58l1.03-3.18H3.94a.86.86 0 0 0-.81.59L1.35 9.39a.86.86 0 0 0 .31.96l8.34 6.06-3.21-9.87L12 14.77l5.21-3.79-3.21 9.87 8.34-6.06a.86.86 0 0 0 .31-.96z"/>
+          </svg>
+          <span id="gitlab-login-label">Connect GitLab</span>
+        </a>
+        <button id="new-chat" class="ghost-btn" title="Start a new chat">New chat</button>
+      </div>
+    </header>
+
+    <main id="messages" class="messages">
+      <div class="welcome">
+        <div class="welcome__icon">◆</div>
+        <h2>Let's find your first contribution</h2>
+        <p>Tell me your skills and experience, and I'll match you with beginner-friendly GitLab issues, read the repo, and draft an implementation plan.</p>
+        <div class="suggestions">
+          <button class="chip">I know Python. Find me some open source projects to contribute</button>
+          <button class="chip">I'm a beginner in JavaScript and Docker — what should I work on?</button>
+          <button class="chip">Find good first issues for someone who knows React</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <form id="chat-form" class="composer__form">
+        <textarea id="input" rows="1" placeholder="Ask ContribPilot…" autocomplete="off"></textarea>
+        <button id="send" type="submit" class="send-btn" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3 10l12 2-12 2z"/></svg>
+        </button>
+      </form>
+      <p class="composer__hint">ContribPilot can make mistakes. Verify repository details before contributing.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
